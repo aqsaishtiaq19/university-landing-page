@@ -39,6 +39,11 @@ university-landing-page/
 2. Open `index.html` in your browser — no build tools required.
 
 ## 📸 Preview
+<img width="918" height="364" alt="image" src="https://github.com/user-attachments/assets/28b0a07f-5760-4937-b597-a36a61822217" />
+<img width="926" height="436" alt="image" src="https://github.com/user-attachments/assets/1af5124b-eb3c-48bb-9d9b-008d980203a3" />
+<img width="920" height="248" alt="image" src="https://github.com/user-attachments/assets/fe6629f7-ac4a-456f-8a29-4709fc04a294" />
+
+
 
 
 
